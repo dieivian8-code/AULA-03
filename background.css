@@ -1,0 +1,19 @@
+body{
+    background-image: url(/threatening-threaten\ \(2\)\ \(1\).gif);
+}
+figure {
+    width: 650px;
+    height: 800px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+img {
+    height: 300px;
+}
+figcaption{
+    line-height: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: green;
+    font-weight: 900;
+}
